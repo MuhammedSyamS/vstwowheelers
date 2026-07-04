@@ -96,7 +96,7 @@ export default function Login() {
               <Wrench size={26} className="text-white hidden sm:block" />
             </div>
             <h1 className="text-base sm:text-xl font-heading font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-slate-900 to-slate-700 tracking-tight">
-              Akhil Two Wheelers
+              VS Two Wheelers
             </h1>
             <p className="text-[9px] sm:text-[11px] font-bold tracking-[3px] sm:tracking-widest text-blue-600/80 mt-1 uppercase">
               Workshop Management

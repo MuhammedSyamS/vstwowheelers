@@ -64,7 +64,7 @@ export default function SplashScreen() {
         </div>
 
         {/* Brand Name */}
-        <h1 className="text-2xl font-bold text-white tracking-tight mb-1">Akhil Two Wheelers</h1>
+        <h1 className="text-2xl font-bold text-white tracking-tight mb-1">VS Two Wheelers</h1>
         <p className="text-xs font-semibold tracking-widest text-blue-400 uppercase mb-12">Workshop Management</p>
 
         {/* Minimal Progress Bar */}
